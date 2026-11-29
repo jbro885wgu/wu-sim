@@ -5,7 +5,7 @@
 One HTML file, no install, no server, nothing leaves your browser.
 
 - **Continue a finished game:** loads O-Qarbon after quarter 6 (a bike company that lost 1.3M) and lets you try to rescue it.
-- **New game:** start a company from quarter 1.
+- **New game:** starts like the real thing: quarter 1 is set-up only (cash, no inventory, no product), then the test market, then the internet campaign and reports, then R&D and investors. A checklist shows each quarter's tasks and the menu only shows what the quarter needs.
 - **Save / load:** plain `.txt` file with a checksum (a hand-edited file is noticed).
 - **Competitors' profiles:** the four rival firms, from the report numbers.
 - **Rescue lab:** runs six plans side by side from the current state and charts them.
