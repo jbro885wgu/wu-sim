@@ -1,0 +1,19 @@
+# WU: a business simulation you can rescue a failed company in
+
+**Play it: https://jbro885wgu.github.io/wu-sim/**
+
+One HTML file, no install, no server, nothing leaves your browser.
+
+- **Continue a finished game:** loads O-Qarbon after quarter 6 (a bike company that lost 1.3M) and lets you try to rescue it.
+- **New game:** start a company from quarter 1.
+- **Save / load:** plain `.txt` file with a checksum (a hand-edited file is noticed).
+- **Competitors' profiles:** the four rival firms, from the report numbers.
+- **Rescue lab:** runs six plans side by side from the current state and charts them.
+- **Model page:** nine self-checks run in your browser, including a control that must fail.
+
+## What is real and what is assumed
+The costs and capacity (printers, labor, overhead, excess-capacity charge, depreciation, stores, CD, emergency loan) are fitted to one company's quarter reports and replay its quarter 6 income statement to within 0.1%. How customers respond to advertising, price, reputation and features is an **assumption**, calibrated to quarter 6 sales, with every knob editable on the Model page. Rival growth after quarter 6 is an assumption too.
+
+This is an unofficial reconstruction written for study. It is not the school's simulation and is not affiliated with or endorsed by any school or simulation vendor.
+
+Page: https://jbro885wgu.github.io/wu-sim/ · Repo: https://github.com/jbro885wgu/wu-sim
