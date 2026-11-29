@@ -11,8 +11,11 @@ One HTML file, no install, no server, nothing leaves your browser.
 - **Rescue lab:** runs six plans side by side from the current state and charts them.
 - **Model page:** nine self-checks run in your browser, including a control that must fail.
 
+## Design record
+Everything a later contributor needs is in [`design/`](design/README.md): sources, the exact formulas from the reports, decisions, every assumption and how to replace it, results, gaps and the test recipe.
+
 ## What is real and what is assumed
-The costs and capacity (printers, labor, overhead, excess-capacity charge, depreciation, stores, CD, emergency loan) are fitted to one company's quarter reports and replay its quarter 6 income statement to within 0.1%. How customers respond to advertising, price, reputation and features is an **assumption**, calibrated to quarter 6 sales, with every knob editable on the Model page. Rival growth after quarter 6 is an assumption too.
+The scoring (Total Performance = the product of ten indicators), costs and capacity (printers, labor, overhead, excess-capacity charge, depreciation, stores, CD, emergency loan) are fitted to one company's quarter reports and replay its quarter 6 income statement to within 0.1%. How customers respond to advertising, price, reputation and features is an **assumption**, calibrated to quarter 6 sales, with every knob editable on the Model page. Rival growth after quarter 6 is an assumption too.
 
 This is an unofficial reconstruction written for study. It is not the school's simulation and is not affiliated with or endorsed by any school or simulation vendor.
 
